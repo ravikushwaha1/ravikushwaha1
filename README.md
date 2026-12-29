@@ -1,8 +1,5 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,24,36,48&height=220&section=header&text=Ravi%20Kushwaha&fontSize=48&fontColor=ffffff&animation=twinkling&desc=Software%20Engineer%20%7C%20Cloud%20%26%20AI%20Systems%20%7C%20Full-Stack%20Developer&descSize=18&descAlignY=68&descAlign=50" width="100%" alt="Ravi Kushwaha Banner" />
-
 <!-- Dynamic Typing Animation -->
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=AWS+Certified+Cloud+Practitioner;Building+Production-Grade+AI+%26+Cloud+Solutions;Full-Stack+MERN+%26+Spring+Boot+Architect;Competitive+Programmer+(800%2B+Problems+Solved)" alt="Typing SVG" />
