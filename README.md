@@ -10,7 +10,7 @@
   <a href="mailto:ravikushwaha.2024cse@sece.ac.in"><img src="https://img.shields.io/badge/Email-ravikushwaha.2024cse%40sece.ac.in-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/ravi-kushwaha-614659324/"><img src="https://img.shields.io/badge/LinkedIn-Ravi%20Kushwaha-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/ravikushwaha1"><img src="https://img.shields.io/badge/GitHub-ravikushwaha1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://leetcode.com/u/ravikushwaha1/"><img src="https://img.shields.io/badge/LeetCode-338%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="https://leetcode.com/u/ravikumar13308/"><img src="https://img.shields.io/badge/LeetCode-384%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 </p>
 
 </div>
@@ -169,10 +169,10 @@
 
 | Platform | Verified Handle | Problems Solved | Profile Link |
 | :--- | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" width="20" height="20" /> **LeetCode** | `ravikushwaha1` | **338+** | <a href="https://leetcode.com/u/ravikushwaha1/"><b>View LeetCode Profile</b></a> |
-| <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/codechef.svg" width="20" height="20" /> **CodeChef** | `ravikushwaha1` | **350+** | <a href="https://www.codechef.com/users/ravikushwaha1"><b>View CodeChef Profile</b></a> |
-| <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/codeforces.svg" width="20" height="20" /> **Codeforces** | `ravikushwaha1` | **60+** | <a href="https://codeforces.com/profile/ravikushwaha1"><b>View Codeforces Profile</b></a> |
-| ⚡ **SkillRack** | `ravikushwaha1` | **1,300+** | *SECE Institutional Coding Platform* |
+| <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" width="20" height="20" /> **LeetCode** | `ravikumar13308` | **384** | <a href="https://leetcode.com/u/ravikumar13308/"><b>View LeetCode Profile</b></a> |
+| <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/codechef.svg" width="20" height="20" /> **CodeChef** | `ravikushwaha12` | **349** | <a href="https://www.codechef.com/users/ravikushwaha12"><b>View CodeChef Profile</b></a> |
+| <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/codeforces.svg" width="20" height="20" /> **Codeforces** | `Ravikushwaha` | **63** | <a href="https://codeforces.com/profile/Ravikushwaha"><b>View Codeforces Profile</b></a> |
+| ⚡ **SkillRack** | `24CS190` | **1,328** | <a href="https://www.skillrack.com/faces/resume.xhtml?id=515041&key=f3bfa6360da677dc2d389528b23c8161cc3b98bd"><b>View SkillRack Profile</b></a> |
 
 </div>
 
@@ -194,8 +194,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ravi%20Kushwaha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ravi-kushwaha-614659324/)
 [![Email](https://img.shields.io/badge/Email-ravikushwaha.2024cse%40sece.ac.in-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ravikushwaha.2024cse@sece.ac.in)
 [![GitHub](https://img.shields.io/badge/GitHub-ravikushwaha1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ravikushwaha1)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/ravikushwaha1/)
-[![CodeChef](https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/ravikushwaha1)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/ravikumar13308/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/ravikushwaha12)
 
 <br />
 
