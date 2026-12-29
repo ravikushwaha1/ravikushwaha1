@@ -6,6 +6,7 @@
 </a>
 
 <p align="center">
+  <a href="https://ravi-nu.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8C%90_MY_PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="My Portfolio" /></a>
   <a href="mailto:ravikushwaha.2024cse@sece.ac.in"><img src="https://img.shields.io/badge/Email-ravikushwaha.2024cse%40sece.ac.in-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/ravi-kushwaha-614659324/"><img src="https://img.shields.io/badge/LinkedIn-Ravi%20Kushwaha-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/ravikushwaha1"><img src="https://img.shields.io/badge/GitHub-ravikushwaha1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -180,11 +181,6 @@
 ### 📊 GitHub Activity & Metrics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ravikushwaha1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravikushwaha1&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
-</div>
-
-<div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ravikushwaha1&theme=tokyonight&hide_border=true" width="96%" alt="GitHub Streak" />
 </div>
 
@@ -194,6 +190,7 @@
 
 <div align="center">
 
+[![My Portfolio](https://img.shields.io/badge/%F0%9F%8C%90_MY_PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://ravi-nu.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ravi%20Kushwaha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ravi-kushwaha-614659324/)
 [![Email](https://img.shields.io/badge/Email-ravikushwaha.2024cse%40sece.ac.in-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ravikushwaha.2024cse@sece.ac.in)
 [![GitHub](https://img.shields.io/badge/GitHub-ravikushwaha1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ravikushwaha1)
